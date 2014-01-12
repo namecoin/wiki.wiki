@@ -1,4 +1,4 @@
-Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+Convert to [NEP](https://github.com/namecoin/namecoin/issues/34)
 
 ## Goals of this Specification
 * Standardized support for most, if not all<sup>1</sup>, DNS record types.
