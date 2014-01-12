@@ -1,6 +1,6 @@
 ***
 
-Please help up migrate from the [old wiki](http://dot-bit.org/) install to this one!  [Migration status](https://github.com/namecoin/namecoin/issues/35): ~70%.
+Please help up [migrate to the new wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~70%.
 
 ***
 
