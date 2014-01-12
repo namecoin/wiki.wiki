@@ -1,3 +1,5 @@
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+
 This specification has been deprecated. Please refer to the [[Domain Name Specification]] page for the latest spec.
 
 Namespace "d/", used for .bit domain names
