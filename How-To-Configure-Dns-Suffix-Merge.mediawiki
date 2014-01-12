@@ -1,3 +1,5 @@
+Merge with other DNS suffix article
+
 = Warning =
 
 This method will not work with DNS redirector / false DNS records. See [[How_To_Configure_Dns_Suffix#Troubleshooting|Troubleshooting]] for more infos.
