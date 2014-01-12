@@ -1,4 +1,4 @@
-Conver to [https://github.com/namecoin/namecoin/issues/34 NEP]
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
 
 == Bounty: Namecoin Web User Interface (WUI) ==
 
