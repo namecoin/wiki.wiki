@@ -1,4 +1,4 @@
-Move to NEP?
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
 
 ==Messaging System==
 
