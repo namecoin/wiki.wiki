@@ -1,18 +1,23 @@
-== Donate to dot-bit project ==
+Move to namecoin.org
+                                                                                                         
+Donate to dot-bit project
+-------------------------
 
-Bitcoin : 1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4 [http://blockexplorer.com/address/1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4 (balance)]
+Bitcoin : 1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4 [(balance)][]
 
-Namecoin : N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9 [http://explorer.dot-bit.org/a/N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9 (balance)]
+Namecoin : N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9 [(balance)][1]
 
+Project donations will be spread among people who help the project. Here
+are several possibilities :
 
-Project donations will be spread among people who help the project. Here are several possibilities :
+-   New DNS servers that support .bit domains
 
-* New DNS servers that support .bit domains
+-   Namecoin/Software bounty (tor proxy to hidden service, etc)
+````
+Signed addresses
+----------------
 
-* Namecoin/Software bounty (tor proxy to hidden service, etc)
-
-== Signed addresses ==
- -----BEGIN PGP SIGNED MESSAGE-----
+-----BEGIN PGP SIGNED MESSAGE-----
  Hash: SHA1
  
  Bitcoin : 1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4
@@ -35,3 +40,6 @@ Project donations will be spread among people who help the project. Here are sev
  LpRNgg+nasAyEGjGo1sz
  =Ecd3
  -----END PGP SIGNATURE-----
+````
+  [(balance)]: http://blockexplorer.com/address/1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4
+  [1]: http://explorer.dot-bit.org/a/N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9
