@@ -3,7 +3,7 @@
 This is a quick way to get namecoind running on your Linux machine.
 Download & extract the archive and create initial configuration files by executing namecoind:
 
-
+WARNING: this method currently links to out-of-date, pre-hardfork binaries and will not work.  Someone please post the latest linux binary on Namcoin.org and then link it here :p.
 ```Shell
 wget -O /tmp/namecoin.tgz http://dot-bit.org/files/namecoin_linux`getconf LONG_BIT`.tgz
 tar xfz /tmp/namecoin.tgz -C ~/usr/local/bin/
