@@ -1,4 +1,4 @@
-Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+Convert to [NEP](https://github.com/namecoin/namecoin/issues/34)
 
 This specification has been deprecated. Please refer to the [[Domain Name Specification]] page for the latest spec.
 
