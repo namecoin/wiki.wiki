@@ -1,3 +1,5 @@
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+
 __TOC__
 
 This is a proposal for an extended specification for [[Namecoin]]. In the meantime, [[HowToRegisterAndConfigureBitDomains|you can configure your domain with the current specification]].
