@@ -1,4 +1,3 @@
-
 The following is a list of sites that currently accept Namecoin. Please only list services that are presently available (that is, NOT "available soon") and accepting namecoins.
 
   | Service                 | BTC | LTC | USD | EUR | PLN | CZK | RUB | AUD | Trade Fee   | Withdraw Fees           | Comments
