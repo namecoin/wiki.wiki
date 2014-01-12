@@ -13,11 +13,11 @@ are several possibilities :
 -   New DNS servers that support .bit domains
 
 -   Namecoin/Software bounty (tor proxy to hidden service, etc)
-````
+
 Signed addresses
 ----------------
-
------BEGIN PGP SIGNED MESSAGE-----
+````
+ -----BEGIN PGP SIGNED MESSAGE-----
  Hash: SHA1
  
  Bitcoin : 1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4
