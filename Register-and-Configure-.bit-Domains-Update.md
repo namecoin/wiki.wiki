@@ -1,3 +1,5 @@
+This needs an update and a cleanup (are these all of the domain registrars?)
+
 # Register a domain with a registrar
 
 * http://register.dot-bit.org — payments accepted: BTC (Bitcoins)
