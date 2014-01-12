@@ -1,3 +1,5 @@
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+
 ## Goals of this Specification
 * Standardized support for most, if not all<sup>1</sup>, DNS record types.
 * Ability to provide alternative mappings for non-IP networks, to be processed by proxy servers.
