@@ -1,3 +1,4 @@
+Merge with non-advanced version.
 == Test with a working .bit domain ==
 
 After you have chosen one of the configurations below, you can test it by visiting following url, which should display the dot-bit wiki :
