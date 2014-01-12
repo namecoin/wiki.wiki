@@ -1,4 +1,4 @@
-'''!! DRAFT !!'''
+Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
 
 == Aims ==
 
