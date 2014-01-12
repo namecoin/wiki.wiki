@@ -1,5 +1,5 @@
 = Namecoin GUI =
-
+Convert to something....
 == Summary ==
 Register and manage full configuration of your domains (ns forwarding, subdomains, ip, ipv6, alias, etc)
 
