@@ -1,4 +1,4 @@
-Convert to [https://github.com/namecoin/namecoin/issues/34 NEP]
+Convert to an NEP after NEP protocol is resolved.
 
 Client API calls specific to namecoin (not part of the Bitcoin Client:
 [https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_calls_list])
