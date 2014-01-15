@@ -1,6 +1,6 @@
 ***
 
-Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~70%.
+Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~80%.
 
 ***
 
