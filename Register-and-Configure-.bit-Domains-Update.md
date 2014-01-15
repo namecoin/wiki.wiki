@@ -2,10 +2,8 @@ This needs an update and a cleanup (are these all of the domain registrars?)
 
 # Register a domain with a registrar
 
-* http://register.dot-bit.org — payments accepted: BTC (Bitcoins)
-* http://getbit.eu — payments accepted: BTC (Bitcoins)
-* http://dotbit.me — payments accepted: BTC (Bitcoins), NMC (Namecoins) or LTC (Litecoins)
-* https://domaincoin.net — payments accepted: BTC (Bitcoins)
+* [dotbit](http://dotbit.me) Accepts BTC, NMC, or LTC
+* [DomainCoin](https://domaincoin.net) Accepts BTC
 
 Advantages:
 * No need to run your own node
@@ -15,9 +13,9 @@ Disadvantages:
 * Have to trust the registrar
 * You don't own the domain
 
-# Register a domain with namecoin
+# Register a domain using Namecoin-QT
 ## How much does it cost
-You can register a .bit domain by buying it with namecoins with the namecoin software. You will be your own registrar by using the namecoin software. The fee consists of two parts: the registration fee plus the transaction fee (as for every transaction).
+You can register a .bit domain for .01 NMC using Namecoin software.  The fee consists of two parts: the registration fee plus the transaction fee (as is the case for every transaction).
 <table>
 <tr><th>Command</th><th>Registration Cost</th><th>Fees</th><th>Summary</th><th>Notes</th></tr>
 <tr><td>name_new</td><td>0.01NMC</td><td>Standard*</td><td>pre-order a domain, fixed cost</td><td><strong>You still don't own the domain!</strong></td></tr>
@@ -26,7 +24,7 @@ You can register a .bit domain by buying it with namecoins with the namecoin sof
 </table>
 \* Standard fees are 0.005NMC (same rules as bitcoin for tx with no fees).
 ## 1. Install the namecoin software
-[Install and configure namecoin](https://github.com/namecoin/namecoin/wiki/Install-and-Configure-Namecoin)
+[[Install and configure namecoin]]
 
 ## 2. Pre-order a domain name
 <name> is your domain without .bit, in lowercase. For internationalized domain names, the [IDNA](http://en.wikipedia.org/wiki/IDNA) ASCII standard is used, and direct Unicode entries are not supported.
