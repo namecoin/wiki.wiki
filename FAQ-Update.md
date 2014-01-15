@@ -1,13 +1,13 @@
 # Bitcoin vs. Namecoin
 
 ## What is the relationship of this project to Bitcoin?
-The code is based on Bitcoin. The block chain is separate, starting from a different genesis block and therefore creating a separate currency - Namecoin. This approach was recommended during the BitDNS discussion on the forum.
+The Namecoin codebase consists of the Bitcoin codebase with relatively minor changes (~400 lines) and addtional functionality built on top on it.  The mining procedure is identical but the block chain is separate, thus creating Namecoin. This approach was taken because Bitcoin developers wanted to focus almost exclusively on making Bitcoin a viable _currency_ while the Namecoin developers were interested in building a general data-value store.  Bitcoin is a data-value store as well but it attempts to limit the type of data that can be stored to financial transactions, so it is more of a monetary-value store.  Namecoin leverages Bitcoin's  monetary-value store but focuses more on additional information which can be stored, such as a domain name system or an identification/authorization database.
+
 ## What are the differences with Bitcoin?
 * There are additional RPC commands which allow you to send special transactions which contain data.
 * Those operations are name_new, name_firstupdate and name_update.
-* Cost of name_firstupdate is sent to nowhere, coins are lost.
-* Those special transactions contain data: a pair of name/value.
-* Those special transactions have an expire time of 36,000 blocks.
+* The coins used to pay for a name_firstupdate operation are currently destroyed, although there are ideas on how to change this.
+* `name_new`, `name_firstupdate` and `name_update` contain a pair of name/value which expire after 36,000 blocks (~250 days).
 * The "d/" prefix is used to register a domain name, without the .bit TLD:
 `{
     "name" : "d/opennic",
@@ -16,17 +16,16 @@ The code is based on Bitcoin. The block chain is separate, starting from a diffe
 },`
 
 ## What are the similarities with Bitcoin?
-* 21 millions namecoins maximum, minus the lost coins.
-* 50 coins are generated each block, each 210000 blocks (around 4 years), divide the reward by two.
+* 21 millions namecoins total, minus the lost coins.
+* 50 coins are generated each block, each 210000 blocks (around 4 years), the reward halves by two.
 
 # General
-
 ## How does Namecoin work?
 The Namecoin software is used to register names and store associated values in the blockchain, a shared database distributed by p2p in a secure way. The software can then be used to query the database and retrieve data.
 ## How much does it cost to register a domain (a.k.a. a name)?
-The cost includes a network fee and a transaction fee. The fees are denominated in namecoins (NMC). Initially, the network fee is 50 NMC. The network fee decreases 2x every 2 months. Starting from block 24,000, the decline in network fees will speed up by a factor of 4. You can check the current cost here.
+The cost includes a network fee and a transaction fee. As of 2014-1-15 the price is .01 NMC but there are plans to make this more dynamic.
 ## How do I obtain namecoins?
-You can get them in the usual Bitcoin way, by mining or by obtaining them from someone else, trading.
+You can mining them or trade them, see [[How to get Namecoins]].
 ## Who gets the network fee?
 The network fees are destroyed by the transaction. Nobody gets them.
 ## Who gets the transaction fee?
@@ -34,9 +33,9 @@ The miners do, just like in Bitcoin. Initially a reasonable transaction fee is e
 ## How long are names good for?
 You have to execute an update on a name every 36,000 blocks (approx. ~250 days) or it expires. There are no network fee for updates.
 ## Do I have to pay renewal fees?
-No, only Bitcoin-like transaction fees, currently 0.00 or 0.01 NMC.
+Not at the moment, although there are plans to change this..
 ## Can Namecoin be used to register other data types?
-Namecoin can be used to register any other data types. They will all follow the same rules (expire time, data size limit, etc).
+Namecoin can be used to register any data type of data. Each record must follow the same rules (expire time, data size limit, etc) but there are plans to restrict records to a defined specification.
 
 # Design
 
@@ -48,10 +47,3 @@ The network fee is initially high, but will be negligible after a couple of year
 Names and values are attached to special coins with a value of 0.01 NMC. Updates are performed by creating a transaction with the name's previous coin as input.
 ## What if I spend that special coin by mistake?
 The code prevents those coins from being used for normal payments.
-
-# Mining
-
-## Can I use existing Bitcoin miners?
-Yes.
-## I have to choose whether to mine Namecoin or Bitcoin?
-No, you can mine both now. See Merged_Mining.
