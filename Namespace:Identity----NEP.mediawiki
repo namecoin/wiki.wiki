@@ -96,6 +96,14 @@ Regexp (to be confirmed) :
     }
  }
 </div>
+|-
+| bitmessage
+| associate the id with a bitmessage address
+| * a bitmessage address
+|
+ {
+    "bitmessage"    : "BM-orkCbppXWSqPpAxnz6jnfTZ2djb5pJKDb"
+ }
 |}
 
 ==Other possible usages==
@@ -148,14 +156,5 @@ Allow to securely get a different address for each customer (or anything else, i
  {
     "xmpp"    : "jabber@dot-bit.org"
  }
-|-
-| bitmessage
-| associate the id with a bitmessage address
-| * a bitmessage address
-|
- {
-    "bitmessage"    : "BM-orkCbppXWSqPpAxnz6jnfTZ2djb5pJKDb"
- }
-
 
 |}
