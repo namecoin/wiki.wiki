@@ -1,5 +1,3 @@
-This needs an update and a cleanup (are these all of the domain registrars?)
-
 # Register a domain with a registrar
 
 * [dotbit](http://dotbit.me) Accepts BTC, NMC, or LTC
