@@ -3,12 +3,10 @@
 Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~70%.
 
 ***
-
 ## Quick Links
 * [[FAQ]]
 * [[Build Namecoin From Source]]
 * [[How to Get Namecoins]]
-
 #About
 Namecoin is a peer-to-peer '''generic''' name/value datastore system based on the [Bitcoin](http://www.bitcoin.org) crypto-currency.
 Namecoin allows you to:
@@ -18,10 +16,9 @@ Namecoin allows you to:
 
 All of this is done pseudonymously (data is linked to a randomly generated addresses) and in a decentralized manner which is strongly resistant to censorship.
 
-There are plenty of possible [[Namespaces]], it's just a `Key` => `Value` store after all!
-
-*  DNS: `domain_name` => `domain_zone_configuration`
-*  Identity: `user_name` => `user_public_identity` (or email, gpg key)
+There are plenty of possible [[Namespaces]], it's just a `Key` => `Value` store after all!  The DNS and ID namespaces already have formal specifications, but many others are possible.
+*  DNS (d/): `domain_name` => `domain_zone_configuration`
+*  Identity (id/): `user_name` => `user_public_identity` (or email, gpg key)
 *  Timestamping: `document_revision` => `document_hash`
 
 ##External Links
