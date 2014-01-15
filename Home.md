@@ -8,6 +8,7 @@ Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issue
 * [[FAQ]]
 * [[Build Namecoin From Source]]
 * [[How to Get Namecoins]]
+* [List of all pages](https://github.com/namecoin/wiki/wiki/_pages)
 
 #About
 Namecoin is a peer-to-peer '''generic''' name/value datastore system based on the [Bitcoin](http://www.bitcoin.org) crypto-currency.
