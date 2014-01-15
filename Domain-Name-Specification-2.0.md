@@ -1,4 +1,4 @@
-Convert to [NEP](https://github.com/namecoin/namecoin/issues/34)
+Convert to an NEP after NEP protocol is resolved.
 
 ## Goals of this Specification
 * Standardized support for most, if not all<sup>1</sup>, DNS record types.
