@@ -1,6 +1,6 @@
 ***
 
-Please help up [migrate to the new wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~70%.
+Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issues/35)!  Migration status: ~70%.
 
 ***
 
@@ -9,6 +9,7 @@ Please help up [migrate to the new wiki](https://github.com/namecoin/namecoin/is
 * [[Build Namecoin From Source]]
 * [[How to Get Namecoins]]
 
+#About
 Namecoin is a peer-to-peer '''generic''' name/value datastore system based on the [Bitcoin](http://www.bitcoin.org) crypto-currency.
 Namecoin allows you to:
 * Securely register and transfer arbitrary names (keys), '''no possible censorship!'''
