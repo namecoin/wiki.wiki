@@ -1,4 +1,4 @@
-Convert to [NEP](https://github.com/namecoin/namecoin/issues/34)
+Convert to an NEP after NEP protocol is resolved.
 
 # Javascript DNS
 JavaScript DNS is a client-side/browser DNS resolver which complies with the Namecoin [[domain name specification]].  This is the specification outlining the expected behavior of a jsDNS and any related APIs.
