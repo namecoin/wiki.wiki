@@ -1,4 +1,4 @@
-Convert to [NEP](https://github.com/namecoin/namecoin/issues/34)
+Convert to an NEP after NEP protocol is resolved.
 
 This specification has been deprecated. Please refer to the [[Domain Name Specification]] page for the latest spec.
 
