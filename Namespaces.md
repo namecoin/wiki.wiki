@@ -7,6 +7,6 @@ Application              | Title                                                
 [[Messaging System]]     | Send messages between namecoin users                  | Draft      | m
 [[Personal Namespace]]   | GPG, SSL, identities, etc                             | Draft      | p
 [[Alias System]]         | To map a name to a bitcoin/namecoin/else address      | Deprecated | a
-[[Identity System]]      | Public ID information (email, reference /p, etc)      | Used       | id
+[[Identity]]             | Public ID information (email, reference /p, etc)      | Used       | id
 [[Tor]]                  | .tor TLD for onion websites                           | Draft      | tor
 [[I2P]]                  | .i2p TLD for I2P websites                             | Draft      | i2p
