@@ -1,4 +1,5 @@
 ### Quick start on Linux
+#### Download & Install
 The fastest way to get going on Linux is to add this (unofficial) [Namecoin repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
 
 You can also download and unpack the binary directly:
@@ -8,7 +9,7 @@ WARNING: this links is currently out-of-date, pre-hardfork binaries and will not
 wget -O /tmp/namecoin.tgz http://dot-bit.org/files/namecoin_linux`getconf LONG_BIT`.tgz
 tar xfz /tmp/namecoin.tgz -C ~/usr/local/bin/
 ```
-
+#### Add Config
 Fill in the configuration:
 
 ```Shell
@@ -18,7 +19,7 @@ rpcpassword=`openssl rand -hex 30` \n\
 rpcport=8334" > ~/.namecoin/namecoin.conf
 ```
 
-And finally start namecoind:
+#### Run Namecoin
 
 `~/namecoind -daemon`
 
