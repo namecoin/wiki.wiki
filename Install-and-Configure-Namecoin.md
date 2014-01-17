@@ -2,9 +2,9 @@
 #### 1 Download & Install
 The fastest way to get going on Linux is to add this (unofficial) [Namecoin repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
 
-~~You can also download and unpack the binary directly.~~ TOTALLY BROKEN will be fixed as soon as we get done overhauling our web infrastructure.
+~~You can also download and unpack the binary directly.~~ Binaries will be unavailable until we finish [overhauling our web infrastructure](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482).  Until then you can use the above packages or [[build namecoin from source]].
 ```Shell
-wget -O /tmp/namecoin.tgz http://dot-bit.org/files/namecoin_linux`getconf LONG_BIT`.tgz
+wget -O /tmp/namecoin.tgz http://broken`getconf LONG_BIT`.tgz
 tar xfz /tmp/namecoin.tgz -C ~/usr/local/bin/
 ```
 #### 2 Add Config
@@ -27,7 +27,7 @@ If you want to skip the -deamon flag you can run:
 
 ### Download
 ***
-[Download](http://dot-bit.org) namecoin from the homepage and extract the archive. 
+~~[Download](http://dot-bit.org) namecoin from the homepage and extract the archive~~  Unavailable until [new host](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482) is up and running.  Please use package installer for now or build from source.
 
 ### Configuration
 ***
