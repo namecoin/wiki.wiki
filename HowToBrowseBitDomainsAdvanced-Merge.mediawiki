@@ -93,6 +93,19 @@ In your named.conf.local file add:
 
 - : you are not fully autonomous
 
+==== Unbound support that forward .bit requests to existing servers ====
+
+In your unbound.conf file add:
+	
+    domain-insecure: "bit"
+    stub-zone:
+       name: "bit"
+       stub-addr: 178.32.31.41
+       stub-addr: 78.47.86.43
+       stub-addr: 95.211.195.245
+       stub-addr: 2001:1af8:4020:a037:1::1000
+       stub-addr: 162.243.56.54
+
 ===== MrCaseyJames BindCoin Forwarder (Ubuntu + Bind9) =====
 
 This is a shell script for Ubuntu (works best with a fresh install) to setup a Public DNS Server with Bind9 to add support to resolve the TLD .bit with use of forwarders. This utilizes Bind and also checks hourly for the current list of public .bit DNS servers. This script will simplify the process greatly.
