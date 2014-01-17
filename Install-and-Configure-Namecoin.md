@@ -25,11 +25,11 @@ If you want to skip the -deamon flag you can run:
 
 `echo "daemon=1" >> ~/.namecoin/namecoin.conf`
 
-### Download
+### 1 Download
 ***
-~~[Download](http://dot-bit.org) namecoin from the homepage and extract the archive~~  Unavailable until [new host](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482) is up and running.  Please use package installer for now or build from source.
+~~[Download](http://dot-bit.org) namecoin from the homepage and extract the archive~~  Binaries will be unavailable until we finish [overhauling our web infrastructure](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482).  Until then you can use the above packages or [[build namecoin from source]].
 
-### Configuration
+### 2 Configuration
 ***
 Start namecoind to create the config folder: 
 
@@ -66,11 +66,10 @@ Populate a file "namecoin.conf" with at least these lines:
 ```
 rpcuser=your_user
 rpcpassword=your_pass
-rpcport=8336
-daemon=1
+rpcport=8334
 ```
 
-Replace your_user and your_pass with any values of your choosing.
+Replace your_user and your_pass with any values of your choosing.  You can also add `daemon=1` if you want to run namecoind as a deamon by default.
 
 Also add this line if you want to solo mine: 
 
