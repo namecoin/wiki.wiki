@@ -79,15 +79,9 @@ Below is a list of possible entries. Matching DNS resource record types are also
 | <tt>ns</tt> | Array of master nameservers of the configured domain, which can be either IPs or absolute domain names. Note that this delegates all IP related responsibility of this domain and its sub-domains to the master server, effectively bypassing other settings (e.g. <tt>ip</tt>). ''(see [[#Implementation]])'' | <tt>NS</tt> | <tt>&quot;ns&quot;: ["ns.myserver.net", "192.168.3.4"]</tt>
 | <tt>delegate</tt> | Delegates control of this domain to the given Namecoin name, or a sub-domain entry defined within that name. All other entries are ignored. ''(see [[#Importing and delegation]])'' | [[#Importing and delegation|*]] | <tt>&quot;delegate&quot;: [&quot;s/example74845&quot;]</tt>
 | <tt>import</tt> | Imports specified entries from Namecoin names and merges with the current one. ''May be implemented in the future to meet demands about extra space and data sharing.'' | [[#Importing and delegation|*]] | <tt>"import": [ ["d/example", "www"] ]</tt>
-| <tt>map</tt> | Maps sub-domains to their respective configurations. (see [[#Sub-domains]]) | - | <tt>"map": {<br />"www": { "alias" : "www.example.com." },<br />"www2": { "delegate": ["d/example", "www"] }<br />}</tt>
+| <tt>map</tt> | Maps sub-domains to their respective configurations. (see [[#Sub-domains]]) | - | <pre>"map": {<br />    "www": { "alias" : "www.example.com." },<br />    "www2": { "delegate": ["d/example", "www"] }<br />}</pre>
 | <tt><i>deprecated :</i><br />fingerprint<br />See "tls" below.</tt> | Specifies one or more certificate fingerprints. (see [[#TLS support]]) | - | <tt>"fingerprint": [ "15:91:52:97:10:88:CD:44:9C:F7:23:81:78:C3:50:3B:09:20:56:2A", "63:08:84:E2:79:CB:11:07:F1:FB:8A:6B:11:A6:4D:1B:14:76:3F:8E" ]</tt>
-| <tt>tls</tt> | Specifies one or more certificate fingerprints for specific protocols and ports. Attempts to follow the DANE protocol closely. Adds includeSubdomains.<br />Complete protocol specification http://dot-bit.org/forum/viewtopic.php?f=5&t=1137 | - | <tt><pre>"tls": {
-    "tcp": {
-        443: [ [1, "660008F91C07DCF9058CDD5AD2BAF6CC9EAE0F912B8B54744CB7643D7621B787", 1] ]
-    } {
-        25: [ [1, "660008F91C07DCF9058CDD5AD2BAF6CC9EAE0F912B8B54744CB7643D7621B787", 1] ]
-    }
-}</pre></tt>
+| <tt>tls</tt> | Specifies one or more certificate fingerprints for specific protocols and ports. Attempts to follow the DANE protocol closely. Adds includeSubdomains.<br />Complete protocol specification http://dot-bit.org/forum/viewtopic.php?f=5&t=1137 | - | <pre>"tls": {<br />    "tcp": {<br />        443: [ [1, "660008F9...7621B787", 1] ]<br />    } {<br />        25: [ [1, "660008F9...7621B787", 1] ]<br />    }<br />}</pre>
 
 ### Addresses
 
