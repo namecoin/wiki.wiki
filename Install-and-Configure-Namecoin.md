@@ -1,9 +1,9 @@
 ### Quick start on Linux
-***
-This is a quick way to get namecoind running on your Linux machine.
-Download & extract the archive and create initial configuration files by executing namecoind:
+The fastest way to get going on Linux is to add this (unofficial) [Namecoin repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
 
-WARNING: this method currently links to out-of-date, pre-hardfork binaries and will not work.  Someone please post the latest linux binary on Namcoin.org and then link it here :p.
+You can also download and unpack the binary directly:
+
+WARNING: this links is currently out-of-date, pre-hardfork binaries and will not work.  It will be updated as soon as we get done overhauling our web infrastructure.
 ```Shell
 wget -O /tmp/namecoin.tgz http://dot-bit.org/files/namecoin_linux`getconf LONG_BIT`.tgz
 tar xfz /tmp/namecoin.tgz -C ~/usr/local/bin/
@@ -14,7 +14,7 @@ Fill in the configuration:
 ```Shell
 mkdir ~/.namecoin && \
 echo "rpcuser=`whoami` \n\
-rpcpassword=`openssl rand -hex 20` \n\
+rpcpassword=`openssl rand -hex 30` \n\
 rpcport=8336" > ~/.namecoin/namecoin.conf
 ```
 
