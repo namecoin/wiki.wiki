@@ -15,7 +15,7 @@ Fill in the configuration:
 mkdir ~/.namecoin && \
 echo "rpcuser=`whoami` \n\
 rpcpassword=`openssl rand -hex 30` \n\
-rpcport=8336" > ~/.namecoin/namecoin.conf
+rpcport=8334" > ~/.namecoin/namecoin.conf
 ```
 
 And finally start namecoind:
