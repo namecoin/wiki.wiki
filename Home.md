@@ -6,6 +6,7 @@ Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issue
 
 ## Quick Links
 * [[FAQ]]
+* [[Install and Configure Namecoin]]
 * [[Build Namecoin From Source]]
 * [[How to Get Namecoins]]
 * [List of all pages](https://github.com/namecoin/wiki/wiki/_pages)
