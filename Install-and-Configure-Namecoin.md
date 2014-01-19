@@ -14,7 +14,7 @@ Fill in the configuration:
 mkdir ~/.namecoin && \
 echo "rpcuser=`whoami` \n\
 rpcpassword=`openssl rand -hex 30` \n\
-rpcport=8334" > ~/.namecoin/namecoin.conf
+rpcport=8336" > ~/.namecoin/namecoin.conf
 ```
 
 #### 3 Run Namecoin
@@ -66,7 +66,7 @@ Populate a file "namecoin.conf" with at least these lines:
 ```
 rpcuser=your_user
 rpcpassword=your_pass
-rpcport=8334
+rpcport=8336
 ```
 
 Replace your_user and your_pass with any values of your choosing.  You can also add `daemon=1` if you want to run namecoind as a deamon by default.
