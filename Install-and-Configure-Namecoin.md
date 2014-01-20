@@ -45,7 +45,7 @@ namecoind</td>
 </tr>
 </table>
 
-It will tell you where to create the "namecoin.conf" file.
+It will tell you where to create the "namecoin.conf" file:
 
 ```Shell
 Warning: To use namecoind, you must set rpcpassword=<password>
@@ -77,7 +77,7 @@ Also add this line if you want to solo mine:
 ```
 server=1
 ```
-Now start namecoind again and you will get back to the command prompt. Namecoin runs in the background and will fetch the blockchain (which can take several hours).
+Now start namecoind again and you will get back to the command prompt. Namecoin runs in the background and will fetch the blockchain (which can take several hours).  If you are running Namecoind as a daemon server process we recommend a minimum of 512 Megs of RAM.  You should also open port 8334 to enable faster downloads from your peers. 
 
 To check on the progress of the download, try the namecoin getinfo command from the table below. 
 
