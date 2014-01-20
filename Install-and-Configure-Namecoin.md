@@ -1,6 +1,6 @@
 ### Quick start on Linux
 #### 1 Download & Install
-The fastest way to get going on Linux is to add this (unofficial) [Namecoin repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
+The fastest way to get going on Linux is to add this (unofficial) [repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
 
 ~~You can also download and unpack the binary directly.~~ Binaries will be unavailable until we finish [overhauling our web infrastructure](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482).  Until then you can use the above packages or [[build namecoin from source]].
 ```Shell
