@@ -1,4 +1,4 @@
-### Quick start on Linux
+## Quick start on Linux
 #### 1 Download & Install
 The fastest way to get going on Linux is to add this (unofficial) [repository](http://software.opensuse.org/download.html?project=home%3Ap_conrad%3Acoins&package=namecoin) to your package manager.  To run namecoin without the QT interface, run namecoind.
 
@@ -25,11 +25,12 @@ If you want to skip the -deamon flag you can run:
 
 `echo "daemon=1" >> ~/.namecoin/namecoin.conf`
 
-### 1 Download
+## Detailed Instructions Linux
+#### 1 Download
 ***
 ~~[Download](http://dot-bit.org) namecoin from the homepage and extract the archive~~  Binaries will be unavailable until we finish [overhauling our web infrastructure](https://dot-bit.org/forum/viewtopic.php?f=2&t=1482).  Until then you can use the above packages or [[build namecoin from source]].
 
-### 2 Configuration
+#### 2 Configuration
 ***
 Start namecoind to create the config folder: 
 
@@ -80,7 +81,7 @@ Now start namecoind again and you will get back to the command prompt. Namecoin 
 
 To check on the progress of the download, try the namecoin getinfo command from the table below. 
 
-### Important Commands
+#### Important Commands
 ***
 
 <table>
