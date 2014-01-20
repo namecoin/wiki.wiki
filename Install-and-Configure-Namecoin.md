@@ -11,10 +11,10 @@ tar xfz /tmp/namecoin.tgz -C ~/usr/local/bin/
 Fill in the configuration:
 
 ```Shell
-mkdir ~/.namecoin && \
-echo "rpcuser=`whoami` \n\
-rpcpassword=`openssl rand -hex 30` \n\
-rpcport=8336" > ~/.namecoin/namecoin.conf
+mkdir -p ~/.namecoin && \
+echo "rpcuser=`whoami`" >> ~/.namecoin/namecoin.conf \
+echo "rpcpassword=`openssl rand -hex 30`" >> ~/.namecoin/namecoin.conf \
+echo "rpcport=8336" >> ~/.namecoin/namecoin.conf
 ```
 
 #### 3 Run Namecoin
