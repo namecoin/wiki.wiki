@@ -5,7 +5,7 @@ Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issue
 ***
 
 ## Quick Links
-* Official homepage: http://namecoin.info (includes binaries)
+* Official homepage: http://namecoin.info (includes windows binary)
 * [[Install and Configure Namecoin]]
 * [[Build Namecoin From Source]]
 * Github: https://github.com/namecoin/namecoin
