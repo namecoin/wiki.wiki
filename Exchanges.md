@@ -2,6 +2,7 @@ The following is a list of sites that currently accept Namecoin.  All of them al
 
 Service                 | USD | EUR | Trade Fee   | Withdraw Fees                   | Comments 
 ----------------------- | --- | --- | ----------- | -----------------------         | --------
+[24Change][]            |  X  |  X  | varies      | varies                          | Cryptocoins buy/sell service. Accepting Namecoin, Bitcoin, Litecoin. Offers lots of e-currencies, instant bank deposits, Wire Transfer, SEPA, Visa and MasterCard payments.
 [CryptoTrade][]         |  X  |  X  | 0.2 %       | 0.01 NMC / 0.001 BTC            | Fund using [OKpay][] and [PerfectMoney][]
 [Lilion Transfer][]     |  X  |  X  | varies      | varies                          | Offers lots of international currencies and instant bank deposits.
 [Vircurex][]            |     |     | 0.2 %       | 0.002 BTC / 0.01 NMC            | 
@@ -20,4 +21,5 @@ Service                 | USD | EUR | Trade Fee   | Withdraw Fees               
 [Cryptsy]: https://www.cryptsy.com/
 [CoinMKT]: http://coinmkt.com
 [Kraken]: https://www.kraken.com
+[24Change]: https://www.24change.com
 _Please only list services that are presently available (that is, NOT "available soon") and accepting namecoins._
