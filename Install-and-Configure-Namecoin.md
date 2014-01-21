@@ -72,7 +72,7 @@ Replace your_user and your_pass with any values of your choosing.
 After creating the configuration file re/start namecoind. Namecoin runs in the background and will fetch the blockchain (which can take several hours).  
 #### Tips:
 * If you are running Namecoind as a daemon server process we recommend a minimum of 512MB of RAM.
-* Forward port 833**4** to your machine to maximize your download speed.
+* Forward port `8334` (note the **4**) to your machine to maximize your download speed.
 * You can check on the progress of the download using the namecoin getinfo command and comparing the 'blocks' value to the [current total number of blocks.](http://explorer.dot-bit.org/stats/block_count.txt).
 * If you want to run namecoind as a deamon by default (and skip the -deamon flag) add `daemon=1` to your namecoin.conf file: `echo "daemon=1" >> ~/.namecoin/namecoin.conf`
 
