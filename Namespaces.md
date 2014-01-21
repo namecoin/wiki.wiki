@@ -3,10 +3,10 @@ While Namecoin is a generic `key`=>`value` store, there are specifications for t
 Application              | Title                                                 | Status     | Namespace
 ------------------------ | ----------------------------------------------------- | ---------- | -----------
 [[Domain Names]]         | .bit TLD                                              | Used       | d
-[[Domain Names]]         | non-resolvable Domain data                            | Draft      | dd or s
-[[Messaging System]]     | Send messages between namecoin users                  | Draft      | m
-[[Personal Namespace]]   | GPG, SSL, identities, etc                             | Draft      | p
-[[Alias System]]         | To map a name to a bitcoin/namecoin/else address      | Deprecated | a
+[[Domain Names]]         | non-resolvable Domain data                            | Draft      | -
+[[Messaging System]]     | Send messages between namecoin users                  | Draft      | -
+[[Personal Namespace]]   | GPG, SSL, identities, etc                             | Draft      | -
+[[Alias System]]         | To map a name to a bitcoin/namecoin/else address      | Deprecated | -
 [[Identity]]             | Public ID information (email, reference /p, etc)      | Used       | id
-[[Tor]]                  | .tor TLD for onion websites                           | Draft      | tor
-[[I2P]]                  | .i2p TLD for I2P websites                             | Draft      | i2p
+[[Tor]]                  | .tor TLD for onion websites                           | Draft      | -
+[[I2P]]                  | .i2p TLD for I2P websites                             | Draft      | -
