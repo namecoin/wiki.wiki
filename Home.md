@@ -5,13 +5,13 @@ Please help us [migrate to this wiki](https://github.com/namecoin/namecoin/issue
 ***
 
 ## Quick Links
-* Official homepage: http://namecoin.info (includes windows binary)
-* [[Install and Configure Namecoin]]
-* [[Build Namecoin From Source]]
 * [[FAQ]]
+* [[Install and Configure Namecoin]]
+* [[Register and Configure .bit Domains]] 
+* [Listing of all pages](https://github.com/namecoin/wiki/wiki/_pages)
 * [[How to Get Namecoins]]
-* [List of all pages](https://github.com/namecoin/wiki/wiki/_pages)
-
+* [[Build Namecoin From Source]]
+* [Official Homepage Namecoin.info](http://namecoin.info) (includes windows binary)
 
 #About
 Namecoin is a peer-to-peer '''generic''' name/value datastore system based on the [Bitcoin](http://www.bitcoin.org) crypto-currency.
