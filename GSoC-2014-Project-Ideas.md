@@ -68,5 +68,29 @@ If you are interested in working on one of the following projects, get in touch 
   <td>domob, ?</td>
 </tr>
 
+<tr>
+  <td>File Signing & Verification</td>
+  <td>Namecoin can provide an excellent base for signing files (like software releases) and verifying their integrity, without the need to distribute signature files (as with GPG) alongside the downloads.  See <a href="https://dot-bit.org/forum/viewtopic.php?f=2&t=1059&sid=109cbfe8a6ac7a4a388a56a0e10db8d2">this proposal</a>.  Implement a tool that handles this, both for signers and users just wanting to verify their downloads (should be easy to use for them).  You can propose a programming language / toolkit to use for this project.  There exists already some code to interface to the Namecoin API over JSON-RPC for some languages (C++, Python, PHP), and it is easy to do from others as well.</td>
+  <td>Easy</td>
+  <td>Ability to design and develop your own software project, skills in designing an easy-to-use and cross-platform UI.  Basic understanding of how Namecoin works.</td>
+  <td>domob, phelix?, ?</td>
+</tr>
+
+<tr>
+  <td>Secure Public Key Distribution</td>
+  <td>Namecoin is very well suited to distribute any type of "public key" for human-readable names / online identities.  This has already been taken advantage of for Bitmessage, and a proof-of-concept implementation for OTR fingerprints in Pidgin exists, too.  Think about other possible uses (e. g., Bitcoin addresses in wallet software like Electrum, or GPG keys) and implement them.</td>
+  <td>Easy</td>
+  <td>Knowledge about the particular use-case and tool where you want to add Namecoin support, and basic understanding of Namecoin and public key crypto systems.</td>
+  <td>domob, ?</td>
+</tr>
+
+<tr>
+  <td>Your Own Namecoin Use</td>
+  <td>Namecoin can be used for lots of novel and interesting use-cases.  You can propose your own and discuss it with us!</td>
+  <td>?</td>
+  <td>?</td>
+  <td>?</td>
+</tr>
+
 </tbody>
 </table>
