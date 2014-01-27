@@ -28,5 +28,13 @@ If you are interested in working on one of the following projects, get in touch 
   <td>domob, biolizard89?, ?</td>
 </tr>
 
+<tr>
+  <td>Name/Value Encryption</td>
+  <td>Develop a reliable protocol for encrypting / obfuscating names and values in the blockchain, to prevent it from containing illegal material in the clear, and implement it.  Some first ideas were already given by <a href="https://en.bitcoin.it/wiki/User:Gmaxwell/namecoin_that_sucks_less">gmaxwell</a>, and others have been brought up in discussions.  We first need to decide on a good system based on your ideas and proposals, and then you need to implement that into Namecoin.</td>
+  <td>Hard</td>
+  <td>Very good knowledge about cryptography and understanding of the Bitcoin/Namecoin code-base and internals.</td>
+  <td>ryan-c?, thecoder/snailbrain?, ?</td>
+</tr>
+
 </tbody>
 </table>
