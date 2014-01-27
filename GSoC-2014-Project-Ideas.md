@@ -33,7 +33,15 @@ If you are interested in working on one of the following projects, get in touch 
   <td>Develop a reliable protocol for encrypting / obfuscating names and values in the blockchain, to prevent it from containing illegal material in the clear, and implement it.  Some first ideas were already given by <a href="https://en.bitcoin.it/wiki/User:Gmaxwell/namecoin_that_sucks_less">gmaxwell</a>, and others have been brought up in discussions.  We first need to decide on a good system based on your ideas and proposals, and then you need to implement that into Namecoin.</td>
   <td>Hard</td>
   <td>Very good knowledge about cryptography and understanding of the Bitcoin/Namecoin code-base and internals.</td>
-  <td>ryan-c?, thecoder/snailbrain?, ?</td>
+  <td>gmaxwell???, ryan-c?, thecoder/snailbrain?, ?</td>
+</tr>
+
+<tr>
+  <td>Improved Privacy</td>
+  <td>Namecoin suffers the same problems with lack of anonymity and tracability of coin flows that Bitcoin does.  When Namecoin is used for its stated purpose to provide censorship-resistant browsing and registration of domains for possibly controversial purposes (Wikileaks?), this may be even a bigger problem than with Bitcoin.  You can think of ways to fix this, possibly by implementing <a href="https://bitcointalk.org/index.php?topic=279249.0">CoinJoin</a> / porting over the existing ideas from Bitcoin or by integrating <a href="http://zerocoin.org/">Zerocoin technology</a>.</td>
+  <td>Hard</td>
+  <td>Excellent knowledge about cryptography and good understanding of the Bitcoin/Namecoin internals.</td>
+  <td>domob, gmaxwell???, ?</td>
 </tr>
 
 </tbody>
