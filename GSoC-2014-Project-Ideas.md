@@ -52,5 +52,21 @@ If you are interested in working on one of the following projects, get in touch 
   <td>etotheipi???, ?</td>
 </tr>
 
+<tr>
+  <td>Block Explorer</td>
+  <td>Extend one of the existing block explorer projects (either <a href="http://explorer.dot-bit.org/">khal's</a> or <a href="https://bitcointalk.org/index.php?topic=22785.0">Abe</a>, for instance) to be a modern web application with good support for names and a nice look & feel.</td>
+  <td>Easy-Medium</td>
+  <td>Experience with web development and design, possibly Ajax.</td>
+  <td>domob, ?</td>
+</tr>
+
+<tr>
+  <td>Online Wallet & Faucet</td>
+  <td>Implement a (secure) online wallet and/or faucet site for Namecoin, in particular also with support for name operations.  Ideally for the online wallet, the private keys should never leave the client machine (similarly to what <a href="https://blockchain.info/wallet">blockchain.info</a> does).  May be coupled with the block explorer project idea.</td>
+  <td>Easy-Medium</td>
+  <td>Experience with web development and design, possibly Ajax.  Good understanding of the cryptographic internals in Bitcoin/Namecoin for client-side private key handling.</td>
+  <td>domob, ?</td>
+</tr>
+
 </tbody>
 </table>
