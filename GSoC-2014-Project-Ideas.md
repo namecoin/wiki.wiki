@@ -20,5 +20,13 @@ If you are interested in working on one of the following projects, get in touch 
   <td>domob, ?</td>
 </tr>
 
+<tr>
+  <td>Android App</td>
+  <td>Implement an Android wallet app and/or support for .bit resolution and/or Namecoin identity logins on Android.  This may be best solved with a light client (see corresponding project idea), but could also be done using a trusted server for Namecoin queries as compromise for now.  Especially for .bit resolution, good understanding of the Android system architecture is probably necessary, as you have to propose a way to make this happen (on rooted phones interfering with the network stack? providing a proxy server?).  A possible starting point could be <a href="https://guardianproject.info/apps/orbot">Orbot</a> for understanding how they resolve .onion domains.  For the other possible use-cases, no such deep system knowledge is necessary.</td>
+  <td>Medium-Hard</td>
+  <td>Android app development experience, possibly understanding of how networking works on Android.  Intermediate understanding of Namecoin.</td>
+  <td>domob, biolizard89?, ?</td>
+</tr>
+
 </tbody>
 </table>
