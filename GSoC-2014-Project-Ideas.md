@@ -44,5 +44,13 @@ If you are interested in working on one of the following projects, get in touch 
   <td>domob, gmaxwell???, ?</td>
 </tr>
 
+<tr>
+  <td>Armory Port</td>
+  <td>Add Namecoin support to <a href="https://bitcoinarmory.com/">Armory</a>, so that users can take advantage of its advanced features (in particular, cold storage / offline transactions) both for secure storage of NMC as well as names.</td>
+  <td>Medium?</td>
+  <td>Good understanding of how Namecoin works, C++ and Python experience for hacking on Armory.</td>
+  <td>etotheipi???, ?</td>
+</tr>
+
 </tbody>
 </table>
