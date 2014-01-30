@@ -31,4 +31,3 @@ There are plenty of possible [[Namespaces]], it's just a `Key` => `Value` store 
 * [Forum](http://www.dot-bit.org/forum/)
 * [GitHub repo](http://github.com/namecoin/namecoin)
 * [The old wiki](http://dot-bit.org/Main_Page_old)
-* [Github](https://github.com/namecoin/namecoin)
