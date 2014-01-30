@@ -99,8 +99,8 @@ The following fields may be part of the JSON value of an identity name to specif
  $ namecoind name_show id/khal
  {
    "namecoin":
-     ["N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq",
-      "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"]
+     <nowiki>["N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq",
+      "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"]</nowiki>
  }
 
  $ namecoind name_show id/khal
@@ -151,8 +151,8 @@ The following fields may be part of the JSON value of an identity name to specif
 
  {
    "otr":
-     ["D2A5 E5E0 704A 117D 0B43 C7FC 0cae e72C 8FE8 5CA9",
-      "some other fingerprint"]
+     <nowiki>["D2A5 E5E0 704A 117D 0B43 C7FC 0cae e72C 8FE8 5CA9",
+      "some other fingerprint"]</nowiki>
  }
 |-
 |
@@ -175,8 +175,8 @@ The following fields may be part of the JSON value of an identity name to specif
 
  {
    "signer":
-     ["NDgQyGeyTdoopvbUD14GR536FmDiv6esuU",
-      "NBNfCNHWa2HZqnjVSpavcUXRefUbNPP7Jj"]
+     <nowiki>["NDgQyGeyTdoopvbUD14GR536FmDiv6esuU",
+      "NBNfCNHWa2HZqnjVSpavcUXRefUbNPP7Jj"]</nowiki>
  }
 |}
 
