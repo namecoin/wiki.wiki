@@ -9,9 +9,11 @@ The purpose of id/ is to manage a public online identity.
 
 * Any application can retrieve data associated with an identity.
 
-* An identity can be composed of email addresses, bitcoin/namecoin/*coin addresses, gpg key, xmpp address, etc.
+* An identity can be composed of email addresses, bitcoin/namecoin/*coin addresses, gpg key (fingerprint), xmpp address, and other things.
 
-* Each application type that want to store data associated with an identity must be added in the [[Namespace:Identity#Registered applications|registered applications]] list with a description on how data will be formatted.
+* Namecoin addresses associated with the identity (either holding the name or via the 'signer' field) can be used to sign data on behalf of your identity, which can be used for online logins and other applications.
+
+* Each application type that want to store data associated with an identity must be added in the [[Identity#wiki-Registered_Applications|registered applications]] list with a description on how data will be formatted.
 
 ==Syntax==
 
@@ -36,20 +38,22 @@ Regexp (to be confirmed) :
 ==Examples==
 
 '''Fecthing all data from the identity of "khal" :'''
- $ namecoind name_show '''id/khal'''
+ $ namecoind name_show "id/khal"
  {
-    "email"    : "khal@dot-bit.org",
-    "bitcoin"  : "1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4",
-    "namecoin" : "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
+   "email":    "khal@dot-bit.org",
+   "bitcoin":  "1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4",
+   "namecoin": "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
  }
 
 '''Fecthing bitcoin data from the identity of "khal" :'''
- $ namecoind name_jsonget '''id/khal''' bitcoin
+ $ namecoind name_jsonget "id/khal" bitcoin
  {
-    "bitcoin"  : "1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4",
+   "bitcoin": "1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4"
  }
 
-==Registered applications==
+==Registered Applications==
+
+The following fields may be part of the JSON value of an identity name to specify a multitude of different data about an online identity:
 
 {|class="wikitable" border="1" cellspacing="0" cellpadding="5" style="border: 1px solid black; border-collapse: collapse;"
 |-
@@ -58,103 +62,162 @@ Regexp (to be confirmed) :
 ! Rules
 ! Examples
 |-
-| email
-| associate the id with an email address
-| must contain an email address
+|
+ name
+
+| Name of the identity owner.
+| A real name (first and last name) or pseudonym.
 |
  {
-    "email"    : "khal@dot-bit.org"
+   "name": "Daniel Kraft"
  }
 |-
-| namecoin
-| associate the id with a namecoin address
-| * a namecoin address, or<br />* an array of namecoin addresses, or<br />* an object of namecoin addresses with labels (label "default" is required)
+|
+ email
+
+| Store an email address for the identity.
+| Must be a valid email address.
+|
+ {
+   "email": "khal@dot-bit.org"
+ }
+|-
+|
+ namecoin
+
+| Namecoin address of the identity owner.
+| Possible formats:
+* a namecoin address, or
+* an array of namecoin addresses, or
+* an object of namecoin addresses with labels (label "default" is required)
 | 
-<div style="height: 250px; overflow-y: scroll;">
  $ namecoind name_show id/khal
  {
-    "namecoin" :
-    {
-      "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
-    }
+   "namecoin": "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
  }
 
  $ namecoind name_show id/khal
  {
-    "namecoin" :
-    {
-      ["N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq", "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"]
-    }
+   "namecoin":
+     ["N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq",
+      "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"]
  }
 
  $ namecoind name_show id/khal
  {
-    "namecoin" :
-    {
-      "default" : "N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq",
-      "donation": "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
-    }
+   "namecoin":
+     {
+       "default": "N15mJsVMHNtVDedDnD8vu82M5hCfn3nJWq",
+       "donation": "N2pGWAh65TWpWmEFrFssRQkQubbczJSKi9"
+     }
  }
-</div>
 |-
-| bitmessage
-| associate the id with a bitmessage address
-| * a bitmessage address
+|
+ bitcoin
+
+| Bitcoin address of the identity owner.
+| See "namecoin" above.
+|
+|-
+|
+ bitmessage
+
+| Public Bitmessage address associated to the identity.
+| A valid Bitmessage address.
 |
  {
-    "bitmessage"    : "BM-orkCbppXWSqPpAxnz6jnfTZ2djb5pJKDb"
+   "bitmessage": "BM-orkCbppXWSqPpAxnz6jnfTZ2djb5pJKDb"
+ }
+|-
+|
+ xmpp
+
+| XMPP/Jabber contact.
+| A valid XMPP address.
+|
+ {
+   "xmpp": "jabber@dot-bit.org"
+ }
+|-
+|
+ otr
+
+| OTR public key fingerprint.
+| Fingerprint or array of valid fingerprints.  Each fingerprint is a hex string, case insensitive and may contain spaces for readability that are ignored.
+|
+ {
+   "otr": "D2A5E5E0704A117D0B43C7FC0caee72C8FE85CA9"
+ }
+
+ {
+   "otr":
+     ["D2A5 E5E0 704A 117D 0B43 C7FC 0cae e72C 8FE8 5CA9",
+      "some other fingerprint"]
+ }
+|-
+|
+ gpg
+
+| GPG key fingerprint.
+| See [[Identity#wiki-GPG_Fingerprints|the special section below]].
+|
+|-
+|
+ signer
+
+| Addresses allowed to "sign" on behalf of this identity for certain applications.  The address holding the name is always implied to be a "signer".
+| Namecoin address or array of Namecoin addresses.
+|
+ $ namecoind name_show id/domob
+ {
+   "signer": "NDgQyGeyTdoopvbUD14GR536FmDiv6esuU"
+ }
+
+ {
+   "signer":
+     ["NDgQyGeyTdoopvbUD14GR536FmDiv6esuU",
+      "NBNfCNHWa2HZqnjVSpavcUXRefUbNPP7Jj"]
  }
 |}
 
-==Other possible usages==
+==GPG Fingerprints==
+
+TODO.
+
+==Known Implementations==
 
 {|class="wikitable" border="1" cellspacing="0" cellpadding="5" style="border: 1px solid black; border-collapse: collapse;"
 |-
-! Application
+! Name
+! Link
+! Applications
 ! Description
-! Rules
-! Examples
 |-
-| bitcoin
-| associate the id with a bitcoin address
-| * a bitcoin address, or<br />* an array of bitcoin addresses, or<br />* an object of bitcoin addresses with labels (label "default" is required)
+| Bitmessage
+| [https://bitmessage.org/]
 |
-<div style="height: 250px; overflow-y: scroll;">
- $ namecoind name_show id/khal
- {
-    "bitcoin" :
-    {
-      "default" : "1KHAL8bUjnkMRMg9yd2dNrYnJgZGH8Nj6T",
-      "donation": "1J3EKMfboca3SESWGrQKESsG1MA9yK6vN4"
-    }
- }
+ bitmessage
 
-Allow to securely get a different address for each customer (or anything else, information between brackets will be asked to user) on an untrusted channel (like http), signed with a bitcoin address.
- $ namecoind name_show id/khal
- {
-    "bitcoin" :
-    {
-      "default" :
-      {
-        "url" : "http://merchant.com/bitcoin/getnewaddres/{Your customer id}",
-        "signedWith" : "1KHAL8bUjnkMRMg9yd2dNrYnJgZGH8Nj6T",
-        "useOnce": true
-      }
-    }
- }
-</div>
+| Bitmessage can retrieve addresses from Namecoin identities if they specify an address.
 |-
-| gpg
-| associate the id with a gpg public key
-| TODO
-| See [[Personal_Namespace]]
-|-
-| xmpp
-| associate the id with an xmpp/jabber id
-| * an xmpp address
+| NameID
+| [https://nameid.org/]
 |
- {
-    "xmpp"    : "jabber@dot-bit.org"
- }
+ name
+ email
+ bitcoin
+ namecoin
+ xmpp
+ bitmessage
+ gpg
+ signer
 
+| Can display lots of fields for identities, and you can use the site's support for signing with either the name's address or one of the "signer" addresses to log into an OpenID provider.
+|-
+| Pidgin OTR+NMC
+| [https://dot-bit.org/forum/viewtopic.php?f=2&t=1045]
+|
+ otr
+
+| A proof-of-concept fork of the Pidgin OTR plugin that allows to verify fingerprints against Namecoin identities.
 |}
