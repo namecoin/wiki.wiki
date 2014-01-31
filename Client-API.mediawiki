@@ -33,17 +33,11 @@ makes it public; name_update needed after 36000 blocks (~~250 days) to renew the
 ==name_filter==
 Syntax : namecoind name_filter [regexp] [maxage=36000] [from=0] [nb=0] [stat]
 
-* list all unexpired names
-<code>namecoind name_filter</code>
+* list all unexpired names: namecoind name_filter
+* list all names in the d/ namespace: namecoind name_filter "^d/" 0
+* list names modified last 150 blocks: namecoind name_filter "^d/" 150
+* count names modified last 150 blocks: namecoind name_filter "^d/" 150 0 0 stat
+* list 20 names from number 100: namecoind name_filter "" 0 100 20
+* list all unexpired names which conform to the [http://tools.ietf.org/html/rfc1035 IETF domain name specification]: namecoind name_filter "^d/[a-z][a-z0-9-]{0,60}[a-z0-9]{0,1}$"
 
-* list all names in the d/ namespace
-<code>namecoind name_filter "^d/" 0</code>
-
-* list names modified last 150 blocks
-namecoind name_filter "^d/" 150
-
-* count names modified last 150 blocks
-namecoind name_filter "^d/" 150 0 0 stat
-
-* list 20 names from number 100
-namecoind name_filter "" 0 100 20
+Note that the IETF domain name spec allows uppercase but matches domains in a case-insensitive manner, meaning no two entries can have the same name regardless of case.  To remove the ambiguity the regex "^d/[a-z][a-z0-9-]{0,60}[a-z0-9]{0,1}$" excludes names with upper-case characters.
