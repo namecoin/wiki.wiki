@@ -1,11 +1,8 @@
 Convert to an NEP after NEP protocol is resolved.
 
-Client API calls specific to namecoin (not part of the Bitcoin Client:
-[https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_calls_list])
-
+Namecoin specific API commands (see [https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_calls_list Bitcoin API for the rest]).
 
 Use "namecoind help [command]" to get help for a specific command in the shell.
-
 
 {|class="wikitable" cellpadding="3" style="text-align:left;"
 !Command    !!Parameters &nbsp;&nbsp;&nbsp;&nbsp;        !!Description
@@ -21,11 +18,32 @@ makes it public; name_update needed after 36000 blocks (~~250 days) to renew the
 |-
 |name_history ||<name>|| List all name values of a name.
 |-
-|name_list||  [<name>] || List names in wallet.
+|name_list ||  [<name>] || List names in wallet.
 |-
 |name_new ||<name>||pre-order a domain (you do not own the domain yet); takes 12 blocks to mature; cost: 0.01NMC network fee plus standard tx fee
 |-
 |name_scan || [<start-name>] [<max-returned>] || scan all names, starting at start-name and returning a maximum number of entries (default 500)
 |-
+|name_filter || [regexp] [<maxage=36000>] [from=0] [nb=0] [stat] || scan all names which match "regex" updated in last X blocks (default is 36000).  See example below.
+|-
 |name_update || <name> <value> [<toaddress>] || update, transfer or renew domain; necessary every 36000 blocks (~~250 days); cost: standard tx fee
 |}
+
+
+==name_filter==
+Syntax : namecoind name_filter [regexp] [maxage=36000] [from=0] [nb=0] [stat]
+
+* list all unexpired names
+<code>namecoind name_filter</code>
+
+* list all names in the d/ namespace
+<code>namecoind name_filter "^d/" 0</code>
+
+* list names modified last 150 blocks
+namecoind name_filter "^d/" 150
+
+* count names modified last 150 blocks
+namecoind name_filter "^d/" 150 0 0 stat
+
+* list 20 names from number 100
+namecoind name_filter "" 0 100 20
