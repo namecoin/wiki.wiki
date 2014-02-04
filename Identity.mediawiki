@@ -76,10 +76,30 @@ The following fields may be part of the JSON value of an identity name to specif
  email
 
 | Store an email address for the identity.
-| Must be a valid email address.
+| Possible formats:
+* an email address, or
+* an array of addresses, or
+* an object with labels (label "default" is required)
 |
+ $ namecoind name_show id/khal
  {
    "email": "khal@dot-bit.org"
+ }
+
+ $ namecoind name_show id/khal
+ {
+   "email":
+     <nowiki>["khal@dot-bit.org",
+      "example@otherplace.info"]</nowiki>
+ }
+
+ $ namecoind name_show id/khal
+ {
+   "email":
+     {
+       "default": "khal@dot-bit.org",
+       "business": "khal@example.com"
+     }
  }
 |-
 |
