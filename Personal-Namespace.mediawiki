@@ -1,3 +1,5 @@
+'''[http://dot-bit.org/forum/viewtopic.php?f=5&t=1331 DEPRECATED]''' in favor of [[Identity|id/]]!
+
 Convert to an NEP after NEP protocol is resolved.
 
 ==Personal Namespace==
