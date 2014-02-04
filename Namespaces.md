@@ -5,7 +5,7 @@ Application              | Title                                                
 [[Domain Names]]         | .bit TLD                                              | Used       | d
 [[Domain Names]]         | non-resolvable Domain data                            | Draft      | -
 [[Messaging System]]     | Send messages between namecoin users                  | Draft      | -
-[[Personal Namespace]]   | GPG, SSL, identities, etc                             | Draft      | -
+[[Personal Namespace]]   | GPG, SSL, identities, etc                             | Deprecated | -
 [[Alias System]]         | To map a name to a bitcoin/namecoin/else address      | Deprecated | -
 [[Identity]]             | Public ID information (email, reference /p, etc)      | Used       | id
 [[Tor]]                  | .tor TLD for onion websites                           | Draft      | -
