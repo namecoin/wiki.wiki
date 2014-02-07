@@ -1,4 +1,4 @@
-The following is a list of sites that currently accept Namecoin.  All of them also accept Bitcoin and some accept national currencies as well.
+The following is a list of sites that currently accept Namecoin.  All of them also accept Bitcoin (Exception: EBAY) and some accept national currencies as well.
 
 Service                 | USD | EUR | Trade Fee   | Withdraw Fees                   | Comments 
 ----------------------- | --- | --- | ----------- | -----------------------         | --------
