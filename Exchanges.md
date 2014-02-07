@@ -3,7 +3,7 @@ The following is a list of sites that currently accept Namecoin.  All of them al
 Service                 | USD | EUR | Trade Fee   | Withdraw Fees                   | Comments 
 ----------------------- | --- | --- | ----------- | -----------------------         | --------
 [Kraken][]              |  X  |  X  | 0.05%-0.2%  | 0.005 NMC                       | Deposit: EUR, USD, WON, BTC, LTC, NMC, Ripple XRP, SEPA, Wire Transfer
-[EBAY]                  |     |     | varies      | varies                          | Wire Transfer
+[EBAY]                  |     |     | varies      | varies                          | Wire Transfer, High Prices
 [BTC-e][]               |  X  |  X  | 0.2 %       | 0.001 BTC / 0.1 NMC             | Funding available via SEPA, Wire Transfer, [OKpay][] and others, MT4 support (Real & Demo).
 [Cryptsy][]             |     |     | 0.2 %       | 0.0005 BTC / 0.01 NMC           | 
 [24Change][]            |  X  |  X  | varies      | varies                          | Cryptocoins buy/sell service. Accepting Namecoin, Bitcoin, Litecoin. Selling [BTC-e][] codes. Offers lots of e-currencies, instant bank deposits, Wire Transfer, SEPA, Visa and MasterCard payments.
