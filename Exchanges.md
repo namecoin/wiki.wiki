@@ -4,7 +4,7 @@ Service                 | USD | EUR | Trade Fee   | Withdraw Fees               
 ----------------------- | --- | --- | ----------- | -----------------------         | --------
 [Kraken][]              |  X  |  X  | 0.05%-0.2%  | 0.005 NMC                       | Deposit: EUR, USD, WON, BTC, LTC, NMC, Ripple XRP, SEPA, Wire Transfer, developer of namecoin library
 [EBAY]                  |     |     | varies      | varies                          | Wire Transfer, High Prices (Good for arbitrage trading, selling NMC)
-[BTC-e][]               |  X  |  X  | 0.2 %       | 0.001 BTC / 0.1 NMC             | Funding available via SEPA, Wire Transfer, [OKpay][] and others, MT4 support (Real & Demo).
+[BTC-e][]               |  X  |  X  | 0.2 %       | 0.001 BTC / 0.1 NMC             | Funding available via SEPA, Wire Transfer, [OKpay][] and others, MT4 support (Real & Demo). High NMC trading volume.
 [Cryptsy][]             |     |     | 0.2 %       | 0.0005 BTC / 0.01 NMC           | 
 [Ripple Israel][]       |     |     | varies      | varies                          | Deposit / Withdrawal: Shekel, BTC, LTC, PMC, NMC, Ripple XRP
 [24Change][]            |  X  |  X  | varies      | varies                          | Cryptocoins buy/sell service. Accepting Namecoin, Bitcoin, Litecoin. Selling [BTC-e][] codes. Offers lots of e-currencies, instant bank deposits, Wire Transfer, SEPA, Visa and MasterCard payments.
