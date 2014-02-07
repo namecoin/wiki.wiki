@@ -6,12 +6,14 @@ Service                 | USD | EUR | Trade Fee   | Withdraw Fees               
 [EBAY]                  |     |     | varies      | varies                          | Wire Transfer, High Prices
 [BTC-e][]               |  X  |  X  | 0.2 %       | 0.001 BTC / 0.1 NMC             | Funding available via SEPA, Wire Transfer, [OKpay][] and others, MT4 support (Real & Demo).
 [Cryptsy][]             |     |     | 0.2 %       | 0.0005 BTC / 0.01 NMC           | 
+[Ripple Israel][]       |     |     | varies      | varies                          | Deposit / Withdrawal: Shekel, BTC, LTC, PMC, NMC, Ripple XRP
 [24Change][]            |  X  |  X  | varies      | varies                          | Cryptocoins buy/sell service. Accepting Namecoin, Bitcoin, Litecoin. Selling [BTC-e][] codes. Offers lots of e-currencies, instant bank deposits, Wire Transfer, SEPA, Visa and MasterCard payments.
 [CryptoTrade][]         |  X  |  X  | 0.2 %       | 0.01 NMC / 0.001 BTC            | Fund using [OKpay][] and [PerfectMoney][]
 [Lilion Transfer][]     |  X  |  X  | varies      | varies                          | Offers lots of international currencies and instant bank deposits.
 [Vircurex][]            |     |     | 0.2 %       | 0.002 BTC / 0.01 NMC            | 
 [CoinMKT][]             |  X  |     | 0.5%        | .05% USD / 0.001 BTC / 0.1 NMC  |
                                                                   
+[Ripple Israel]: http://www.rippleisrael.co.il
 [CryptoTrade]: https://crypto-trade.com/ref/jooooo7824
 [OKpay]: https://www.okpay.com/?rbp=new_account
 [PerfectMoney]: https://perfectmoney.com/signup.html?ref=921548
