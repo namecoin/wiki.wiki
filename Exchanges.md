@@ -13,7 +13,7 @@ Service                 | USD | EUR | Trade Fee   | Withdraw Fees               
 [Vircurex][]            |     |     | 0.2 %       | 0.002 BTC / 0.01 NMC            | 
 [CoinMKT][]             |  X  |     | 0.5%        | .05% USD / 0.001 BTC / 0.1 NMC  |
                                                                   
-[Ripple Israel]: http://www.rippleisrael.co.il
+[Ripple Israel]: http://rippleisrael.co.il
 [CryptoTrade]: https://crypto-trade.com/ref/jooooo7824
 [OKpay]: https://www.okpay.com/?rbp=new_account
 [PerfectMoney]: https://perfectmoney.com/signup.html?ref=921548
