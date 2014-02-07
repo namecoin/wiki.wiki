@@ -1,7 +1,7 @@
 # Register a domain with a registrar
 
-* [dotbit](http://dotbit.me) Accepts BTC, NMC, or LTC
-* [DomainCoin](https://domaincoin.net) Accepts BTC
+* [dotbit.me](http://dotbit.me) Accepting: BTC, NMC, or LTC
+* [domaincoin.net](https://domaincoin.net) Accepting: BTC
 
 Advantages:
 * No need to run your own node
