@@ -119,6 +119,4 @@ The following fields may be part of the JSON value of PUF to specify different i
  {
    "revoked": false
  }
-|-
-|
 |}
