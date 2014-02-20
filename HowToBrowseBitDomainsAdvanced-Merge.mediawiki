@@ -30,6 +30,10 @@ Just replace the IP they propose with one in the list below.
 
 - : you are Not fully autoNomous, limited to what a DNS server can do
 
+The following IP address currently supports both opennicproject.org TLDs and the .bit TLD:
+
+178.32.31.41
+
 ==== Use another DNS server only for .bit domains with dnsmasq (linux) ====
 
 Install dnsmasq :
