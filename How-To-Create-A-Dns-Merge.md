@@ -1,1 +1,0 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=How To Create A Dns Merge)
