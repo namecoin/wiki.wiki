@@ -1,0 +1,1 @@
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=Voicedotbit)
