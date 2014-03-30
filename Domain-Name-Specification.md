@@ -1,6 +1,1 @@
-This should point to the latest domain name specification ([[Domain Name Specification 2.0]]) but I am unable to get the `[[include:pagename]]` [syntax](https://github.com/gollum/gollum/wiki#include-other-pages) to work.
-
-[[include:Domain Name Specification 2.0]] 
-
-# See Also
-[[Domain Name Specification 1.0]]
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=Domain Name Specification)
