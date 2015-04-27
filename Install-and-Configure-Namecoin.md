@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=Install and Configure Namecoin)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=Install and Configure Namecoin)
