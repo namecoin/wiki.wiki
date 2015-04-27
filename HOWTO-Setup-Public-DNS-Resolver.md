@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=HOWTO Setup Public DNS Resolver)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=HOWTO Setup Public DNS Resolver)
