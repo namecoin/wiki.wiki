@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=Javascript DNS)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=Javascript DNS)
