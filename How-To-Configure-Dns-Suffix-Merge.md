@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=How To Configure Dns Suffix Merge)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=How To Configure Dns Suffix Merge)
