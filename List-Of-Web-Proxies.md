@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=List Of Web Proxies)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=List Of Web Proxies)
