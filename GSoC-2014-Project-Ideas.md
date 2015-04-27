@@ -1,1 +1,1 @@
-We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.info/index.php?title=GSoC 2014 Project Ideas)
+We've re-migrated back to MediaWiki: [Redirect](https://wiki.namecoin.org/index.php?title=GSoC 2014 Project Ideas)
