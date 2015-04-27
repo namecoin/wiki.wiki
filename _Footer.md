@@ -1,0 +1,1 @@
+We have migrated the wiki: [wiki.namecoin.org](https://wiki.namecoin.org).
